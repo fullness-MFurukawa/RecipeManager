@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeManager.Presentation"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeManager.Tests", "RecipeManager.Tests\RecipeManager.Tests.csproj", "{8B44C2F5-8E66-4AF2-B2CC-AAA44A0C5237}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeManager.Shared", "RecipeManager.Shared\RecipeManager.Shared.csproj", "{0CBEAEE0-941C-469C-ABA4-31293ECF5949}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{8B44C2F5-8E66-4AF2-B2CC-AAA44A0C5237}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8B44C2F5-8E66-4AF2-B2CC-AAA44A0C5237}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8B44C2F5-8E66-4AF2-B2CC-AAA44A0C5237}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CBEAEE0-941C-469C-ABA4-31293ECF5949}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CBEAEE0-941C-469C-ABA4-31293ECF5949}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CBEAEE0-941C-469C-ABA4-31293ECF5949}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CBEAEE0-941C-469C-ABA4-31293ECF5949}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

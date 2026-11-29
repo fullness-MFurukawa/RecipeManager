@@ -17,6 +17,7 @@
     <ProjectReference Include="..\RecipeManager.Domain\RecipeManager.Domain.csproj" />
     <ProjectReference Include="..\RecipeManager.Infrastructure\RecipeManager.Infrastructure.csproj" />
     <ProjectReference Include="..\RecipeManager.Presentation\RecipeManager.Presentation.csproj" />
+    <ProjectReference Include="..\RecipeManager.Shared\RecipeManager.Shared.csproj" />
   </ItemGroup>
 
   <ItemGroup>
@@ -27,6 +28,10 @@
 
   <ItemGroup>
     <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Application\Interactors\" />
   </ItemGroup>
 
 </Project>

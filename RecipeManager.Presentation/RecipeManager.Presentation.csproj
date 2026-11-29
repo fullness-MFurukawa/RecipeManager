@@ -11,6 +11,7 @@
   <ItemGroup>
     <ProjectReference Include="..\RecipeManager.Application\RecipeManager.Application.csproj" />
     <ProjectReference Include="..\RecipeManager.Infrastructure\RecipeManager.Infrastructure.csproj" />
+    <ProjectReference Include="..\RecipeManager.Shared\RecipeManager.Shared.csproj" />
   </ItemGroup>
 
 </Project>
