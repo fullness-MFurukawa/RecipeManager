@@ -1,0 +1,14 @@
+﻿[
+  {
+    "reticleId": "RT00001",
+    "name": "レイヤーA用"
+  },
+  {
+    "reticleId": "RT00002",
+    "name": "レイヤーB用"
+  },
+  {
+    "reticleId": "RT00003",
+    "name": "レイヤーC用"
+  }
+]
