@@ -31,4 +31,5 @@ public class DeriveRecipeCommandAdapter : IAdapter<DeriveRecipeCommand, DeriveRe
             new ExposureDose(source.ExposureDose),
             new FocusOffset(source.FocusOffset));
     }
+
 }
