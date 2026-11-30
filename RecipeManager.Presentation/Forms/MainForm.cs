@@ -41,6 +41,9 @@ public partial class MainForm : Form
     /// </summary>
     private void DeriveRecipeButton_Click(object? sender, EventArgs e)
     {
-        // 演習 8-1 で実装する。
+        // 画面を開くたびに、新しい Form を取得する。
+        // using の指定により、画面が閉じられた時点で Form を破棄する。
+        using var form = _formFactory.Create<RecipeDeriveForm>();
+        form.ShowDialog(this);
     }
 }

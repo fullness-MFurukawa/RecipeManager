@@ -37,12 +37,18 @@ public static class InfrastructureServiceExtensions
         // ---- Adapter ----
         services.AddSingleton<IAdapter<RecipeEntity, Recipe>, RecipeRestoreAdapter>();
         services.AddSingleton<IAdapter<Recipe, RecipeEntity>, RecipeEntityAdapter>();
+        services.AddSingleton<IAdapter<ReticleData, Reticle>, ReticleRestoreAdapter>();
 
         // ---- リポジトリ ----
         services.AddSingleton<IRecipeRepository, RecipeDbRepository>();
 
-        // レチクルのリポジトリの登録は、演習 8-1 で追加する。
-        // reticleFilePath は、その登録で使用する。
+        // ReticleFileRepository は、DI コンテナが決定できない引数（ファイルのパス）を持つため、
+        // 生成の処理を指定して登録する。
+        // パスは引数で受け取った値を渡し、Adapter は DI コンテナから取得して渡す。
+        services.AddSingleton<IReticleRepository>(provider =>
+            new ReticleFileRepository(
+                reticleFilePath,
+                provider.GetRequiredService<IAdapter<ReticleData, Reticle>>()));
 
         return services;
     }
